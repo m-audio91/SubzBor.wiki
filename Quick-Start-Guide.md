@@ -1,4 +1,4 @@
-# SubzBor Quick Start Guide
+# Quick Start Guide
 ### in English
 1. Open your "frame accurate" video editor program and make it display it's timecode values as `Hour:Minute:Second.millisecond` (`:` and `.` separators can be anything your program provides to you). Note: some programs like adobe [primiere has different syntax](http://www.peachpit.com/articles/article.aspx?p=2102372&seqNum=3) like `Hour;Minute;Second;FrameNo`. in those cases you are forced to copy only these part: `Hour;Minute;Second` which means one second accuracy.  
 2. Open SubzBor, click on (**+**) button and Set Input Timecode Format to match the format of your video editor program.  
