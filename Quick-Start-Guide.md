@@ -12,4 +12,4 @@ now add the rest of parts like the first part. and remember, the order should be
 ![Image of SubzBors opensubtitlebutton](https://github.com/m-audio91/SubzBor/raw/master/extra/wikifiles/opensubtitlebutton.gif)  
 5. Hit the Split button.  
 
-**Don't miss [video tutorials](https://github.com/m-audio91/SubzBor/wiki/Video-Tutorials)**
+**Don't miss [video tutorials](https://github.com/m-audio91/SubzBor/wiki/Video-Tutorials)!**
