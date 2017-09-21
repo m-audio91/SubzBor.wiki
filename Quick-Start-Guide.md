@@ -10,4 +10,6 @@ hit OK and you'll see it added to the timings list.
 now add the rest of parts like the first part. and remember, the order should be first to last.
 4. Open your subtitle by dragging it to SubzBor's main window or by using the button with folder icon.  
 ![Image of SubzBors opensubtitlebutton](https://github.com/m-audio91/SubzBor/raw/master/extra/wikifiles/opensubtitlebutton.gif)  
-5. Hit the Split button.
+5. Hit the Split button.  
+
+**Don't miss [video tutorials](https://github.com/m-audio91/SubzBor/wiki/Video-Tutorials)**
