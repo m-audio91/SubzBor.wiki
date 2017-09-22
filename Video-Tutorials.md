@@ -1,4 +1,4 @@
 # SubzBor Video Tutorials
 
-* Video: [using SubzBor alongside OpenShot Video Editor](http://www.aparat.com/v/Z2bfW)
-* Video: [using SubzBor alongside Vidiot](http://www.aparat.com/v/i5bFa)
+* Video: [using SubzBor alongside OpenShot Video Editor](https://youtu.be/ra1PU3gKIps)
+* Video: [using SubzBor alongside Vidiot](https://youtu.be/s5fz4egdOEc)
