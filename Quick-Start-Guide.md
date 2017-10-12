@@ -17,4 +17,5 @@ now add the rest of parts like the first part. and remember, the order should be
 
 ***
 
-**Don't miss [video tutorials](https://github.com/m-audio91/SubzBor/wiki/Video-Tutorials)!**
+**Don't miss [video tutorials](https://github.com/m-audio91/SubzBor/wiki/Video-Tutorials)!**  
+**Description of [keyboard shortcuts](https://github.com/m-audio91/SubzBor/wiki/Keyboard-Shortcuts)**
