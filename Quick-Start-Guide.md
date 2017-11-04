@@ -10,7 +10,7 @@ Some other programs may show you the global frame number instead of a timecode. 
 additionally you may also use SubzBor's `+Delay -Hurry` feature to fine tune some parts.  
 3. Open SubzBor, click on (**+**) button and set input timecode format to match the format of your video editor program (given the information provided in step 2).  
 ![Image of SubzBors timecodeformatdialog](https://github.com/m-audio91/SubzBor/raw/master/extra/wikifiles/timecodeformatdialog.gif)  
-you can make SubzBor to ask the dialog again by using the Reset button (Clockwise Open Circle Arrow).
+you can make SubzBor to ask this dialog again by using the Reset button (Clockwise Open Circle Arrow).
 4. Copy `start` timecode of the first part you've selected to keep, and click the upper paste button in the "Timings editor dialog" of SubzBor (**+**). then Copy `end` timecode and paste it using the lower paste button.  
 ![Image of SubzBors timingseditordialog](https://github.com/m-audio91/SubzBor/raw/master/extra/wikifiles/timingseditordialog.gif)  
 hit OK and you'll see it added to the timings list.  
